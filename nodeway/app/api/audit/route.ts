@@ -65,7 +65,7 @@ export async function POST(request: Request) {
     const replyToEmail = typeof email === 'string' ? email.trim() : '';
 
     const data = await resend.emails.send({
-      from: 'onboarding@resend.dev',
+      from: 'Nodeway <forms@mail.nodeway.link>',
       to: ['jakir@nodeway.io'],
       replyTo: replyToEmail, // ✅ FIXED: Uses 'replyTo' (camelCase) with raw email
       subject: `[Audit Request] ${safeCompany} - ${safeName}`,

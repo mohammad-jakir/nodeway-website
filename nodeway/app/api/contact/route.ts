@@ -24,7 +24,7 @@ export async function POST(request: Request) {
     const { name, company, role, goal } = body;
 
     const data = await resend.emails.send({
-      from: 'onboarding@resend.dev',
+      from: 'Nodeway <forms@mail.nodeway.link>',
       to: ['contact@nodeway.io'], // Replace with your email if verified
       subject: `[Audit Request] ${company} - ${name}`,
       html: `
