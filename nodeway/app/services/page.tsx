@@ -3,7 +3,7 @@
 import Navbar from '@/components/home/Navbar';
 import Footer from '@/components/Footer';
 import ServicesSection from '@/components/home/ServicesSection';
-import CtaSection from '@/components/home/CtaSection';
+import CtaSection from '@/components/home/FinalCTA';
 import PageHero from '@/components/hero/PageHero';
 
 /* -----------------------------------------

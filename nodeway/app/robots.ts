@@ -1,5 +1,3 @@
-// app/robots.ts
-
 import type { MetadataRoute } from "next";
 
 const baseUrl =
@@ -10,6 +8,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
+      disallow: ["/api/"],
     },
     sitemap: `${baseUrl}/sitemap.xml`,
     host: baseUrl,

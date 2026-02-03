@@ -1,4 +1,3 @@
-// app/terms/page.tsx
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '@/components/home/Navbar';
@@ -247,13 +246,13 @@ export default function TermsPage() {
                   <li>
                     Email: <strong>contact@nodeway.io</strong>
                   </li>
-                  <li>
-                    Phone: <strong>+8801711207407</strong>
-                  </li>
                 </ul>
+                <p className="mt-2 text-sm text-slate-600">
+                  For formal requests, please email us. We do not accept terms-related requests over phone.
+                </p>
 
                 <p className="mt-6 text-xs text-slate-500">
-                  These Terms are provided for general informational purposes and do not constitute
+                  These Terms are provided for general informational purposes and does not constitute
                   legal advice. You should consult with a qualified legal professional to adapt
                   these Terms to your specific business, jurisdiction, and risk profile.
                 </p>

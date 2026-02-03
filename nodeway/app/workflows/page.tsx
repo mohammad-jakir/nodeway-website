@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 
 import Navbar from "@/components/home/Navbar";
 import Footer from "@/components/Footer";
-import CtaSection from "@/components/home/CtaSection";
+import CtaSection from "@/components/home/FinalCTA";
 import PageHero from "@/components/hero/PageHero";
 import WorkflowsSection from "@/components/workflows/WorkflowsSection";
 

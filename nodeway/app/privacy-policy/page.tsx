@@ -1,4 +1,3 @@
-// app/privacy-policy/page.tsx
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '@/components/home/Navbar';
@@ -201,10 +200,10 @@ export default function PrivacyPolicyPage() {
                   <li>
                     Email: <strong>contact@nodeway.io</strong>
                   </li>
-                  <li>
-                    Phone: <strong>+8801711207407</strong>
-                  </li>
                 </ul>
+                <p className="mt-2 text-sm text-slate-600">
+                  For formal requests, please email us. We do not accept privacy requests over phone.
+                </p>
 
                 <p className="mt-6 text-xs text-slate-500">
                   This Privacy Policy is provided for general informational purposes and does not
